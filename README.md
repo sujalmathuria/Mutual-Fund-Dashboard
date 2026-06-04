@@ -17,9 +17,6 @@ This project is a Power BI dashboard designed to analyze mutual fund performance
 - DAX
 - Power Query
 
-## Dashboard Preview
-(Add dashboard screenshots here)
-
 ## Key Insights
 - Identified top-performing mutual funds.
 - Compared fund categories based on returns.
