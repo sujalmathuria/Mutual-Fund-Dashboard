@@ -1,0 +1,11 @@
+AMC_name,Mutual Fund Name,category,risk_type,fund_rating,return_1yr,return_3yr,return_5yr,score
+Principal,Principal Global Opportunities Fund Direct Growth,Other,Very High Risk,0.0,0.7386363636363635,0.5428391762301525,17.49,0.49301049720598533
+Quant,Quant Small Cap Fund Direct Plan Growth,Equity,Very High Risk,0.75,0.43554687499999994,1.0,22.73,0.48066406249999993
+Quant,Quant Infrastructure Fund Direct Growth,Equity,Very High Risk,1.0,0.7160866477272727,0.832887910705864,23.91,0.4312699496711138
+HSBC,HSBC Infrastructure Equity Fund Direct Growth,Equity,Very High Risk,0.0,0.49573863636363624,0.559188806791385,5.35,0.4283159943047834
+IDBI,IDBI Small Cap Fund Direct Growth,Equity,Very High Risk,0.5,0.6455965909090908,0.6613739977990882,15.29,0.42436597617227134
+SBI,SBI Magnum Mid Cap Direct Plan Growth,Equity,Very High Risk,0.5,0.5735085227272727,0.6690771891212074,15.67,0.40659115137878554
+Sundaram,Sundaram Diversified Equity Fund Direct Growth,Equity,Very High Risk,0.25,0.8226207386363635,0.41298537965728666,14.26,0.40327891141955235
+HDFC,HDFC Focused 30 Fund Direct Plan Growth,Equity,Very High Risk,0.25,0.6763139204545454,0.498978148089923,11.72,0.40238325018132515
+Principal,Principal Emerging Bluechip Fund Direct Growth,Equity,Very High Risk,0.75,0.9999999999999999,0.5038515956610596,20.68,0.40192579783052973
+Sundaram,Sundaram Small Cap Fund Direct Growth,Equity,Very High Risk,0.25,0.42613636363636354,0.6456531991825185,11.15,0.4006675086821683
